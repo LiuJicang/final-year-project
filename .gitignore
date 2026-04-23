@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+
+# Environments
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs and temp
+logs/
+temp/
+*.log
+
+# Heavy generated outputs
+outputs/
+
+# Large local assets (download separately)
+models/
+embeddings/
+training_data/
+
+# Optional local media / experiment artifacts
+Images/
+content_images/
+style_images/
+
+# Keep only source docs/results code, not local eval artifacts
+evaluation/results_*.csv
+evaluation/_analysis_temp.csv
